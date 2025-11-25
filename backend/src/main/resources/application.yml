@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+pokeapi:
+  base-url: https://pokeapi.co/api/v2
+
+cache:
+  ttl-seconds: 3600
+  max-size: 1000
